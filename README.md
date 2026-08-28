@@ -6,7 +6,10 @@ peptide-to-MHC cross-attention, explicit forward and
 reverse 9-mer binding registers, multi-allelic multiple-instance pooling, and a context
 branch restricted to the EL task.
 
-The paired model release is **[zmactep/MHC-PLM](https://huggingface.co/zmactep/MHC-PLM)**.
+The paired weights-only model release is
+**[zmactep/MHC-PLM](https://huggingface.co/zmactep/MHC-PLM)**. Hugging Face contains the
+Model Card, ensemble manifest, adapter/head weights, and weight license; all source code,
+training configurations, tests, and experiment metrics live in this GitHub repository.
 The default predictor is the four-member ensemble selected on a fold-1 subset that shares
 no peptide 9-mer with the training folds. `stage4` is also available as the fastest and
 best individual checkpoint.

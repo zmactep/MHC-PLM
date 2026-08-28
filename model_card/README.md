@@ -110,21 +110,19 @@ loaded sequentially to limit peak memory.
 
 ## Installation
 
-Clone the model repository, which includes the inference source and locked environment:
+The model repository contains weights and release metadata only. Install the inference
+code from the paired [GitHub source repository](https://github.com/zmactep/MHC-PLM):
 
 ```bash
-git clone https://huggingface.co/zmactep/MHC-PLM
+git clone https://github.com/zmactep/MHC-PLM.git
 cd MHC-PLM
 uv python install 3.10
 uv sync --locked --extra gpu
 ```
 
-Alternatively, install the code from the paired MHC-PLM source checkout and allow its CLI
-to download this model repository automatically.
-
 ## Quick start
 
-The repository contains `examples/input.tsv`:
+The GitHub source repository contains `examples/input.tsv`:
 
 ```text
 id      task  peptide        alleles    mhc_sequences                         context
@@ -132,11 +130,11 @@ ha_ba   ba    PKYVKQNTLKLAT  DRB1_0101  QEFFIASGAAVDAIMWLFLECYDLQRATYHVGFT
 ha_el   el    PKYVKQNTLKLAT  DRB1_0101  QEFFIASGAAVDAIMWLFLECYDLQRATYHVGFT  XXXPKYLATXXX
 ```
 
-Run the full ensemble from the cloned model repository:
+Run the full ensemble. The CLI downloads `ensemble.json` and the required weights from
+this Hugging Face repository automatically:
 
 ```bash
 uv run --locked --extra gpu mhc2-plm-predict \
-  --model-dir . \
   --input examples/input.tsv \
   --output predictions.tsv
 ```
@@ -145,14 +143,13 @@ Run the best individual model only:
 
 ```bash
 uv run --locked --extra gpu mhc2-plm-predict \
-  --model-dir . \
   --members stage4 \
   --input examples/input.tsv \
   --output predictions-stage4.tsv
 ```
 
-From the standalone source repository, omit `--model-dir`; the CLI defaults to
-`zmactep/MHC-PLM` and downloads `ensemble.json` plus the requested weights.
+For an offline deployment, download this model repository separately and pass its local
+path with `--model-dir /path/to/MHC-PLM-model`.
 
 ### Input contract
 
@@ -233,12 +230,16 @@ and temporal splits, calibration, ablations, and direct baseline reruns on ident
 
 ## Reproducibility and provenance
 
-This repository includes:
+This Hugging Face repository includes only:
 
-- inference and training source under `src/mhc2_plm/`;
-- the exact `uv.lock` and vendored Transformers wheel;
-- all study configurations under `configs/`;
-- machine-readable metrics and ensemble comparisons under `results/`.
+- this Model Card (`README.md`);
+- the machine-readable ensemble and base-revision manifest (`ensemble.json`);
+- four adapter/interaction-head checkpoints under `weights/`;
+- the weight notice (`LICENSE_WEIGHTS.md`) and citation metadata (`CITATION.cff`).
+
+Training, inference, evaluation, tests, locked dependencies, configurations, and
+machine-readable experiment results are maintained in the paired
+[GitHub source repository](https://github.com/zmactep/MHC-PLM).
 
 Before release, 21 unit tests passed, Ruff and shell/JSON validation passed, every release
 weight matched its recorded SHA-256, and an actual pinned ESMC-300M adapter inference was
