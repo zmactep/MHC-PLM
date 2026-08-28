@@ -1,0 +1,100 @@
+{
+  "config": {
+    "bundle_root": "/root/mhc2_plm",
+    "data": {
+      "ba_fraction": 0.5,
+      "batch_size": 128,
+      "eval_batch_size": 128,
+      "eval_exclude": "/root/mhc2_plm/data/prepared/validation-fold1/eval.tsv.gz",
+      "eval_max_batches": 64,
+      "eval_root": "/root/mhc2_plm/data/prepared/validation-fold1",
+      "fold": 1,
+      "max_alleles": 14,
+      "max_context_length": 16,
+      "max_mhc_length": 64,
+      "max_peptide_length": 64,
+      "num_workers": 4,
+      "root": "/root/mhc2_plm/data/prepared",
+      "shuffle_buffer": 32768,
+      "steps_per_epoch": 2000
+    },
+    "model": {
+      "allow_reverse": true,
+      "attention_implementation": "sdpa",
+      "backbone": "hf",
+      "backbone_chunk_size": 256,
+      "backbone_dtype": "bf16",
+      "cache_dir": "/root/mhc2_plm/models/huggingface",
+      "core_length": 9,
+      "d_model": 96,
+      "dropout": 0.1,
+      "encoder_heads": 4,
+      "encoder_layers": 2,
+      "freeze_backbone": false,
+      "gradient_checkpointing": false,
+      "interaction_dim": 256,
+      "interaction_heads": 8,
+      "interaction_layers": 2,
+      "lora": true,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "lora_rank": 16,
+      "model_name": "biohub/ESMC-300M",
+      "model_revision": "a59b831785f907e96e6a246b1d142bfb76df31ee",
+      "pooling_temperature": 0.15,
+      "unfreeze_last_n": 0
+    },
+    "optimization": {
+      "adam_beta1": 0.9,
+      "adam_beta2": 0.999,
+      "adam_eps": 1e-08,
+      "ba_loss": "huber",
+      "core_entropy_weight": 5e-05,
+      "early_stopping_patience": 3,
+      "el_pos_weight": 10.04,
+      "epochs": 8,
+      "gradient_accumulation": 1,
+      "learning_rate_backbone": 5e-06,
+      "learning_rate_head": 7.5e-05,
+      "max_grad_norm": 1.0,
+      "metric": "composite",
+      "precision": "bf16",
+      "warmup_fraction": 0.02,
+      "weight_decay": 0.01
+    },
+    "run": {
+      "init_checkpoint": "/root/mhc2_plm/runs/study-esmc-300m-replica-s3333-stage2/best.pt",
+      "name": "study-esmc-300m-replica-s3333-stage3",
+      "output_dir": "/root/mhc2_plm/runs/study-esmc-300m-replica-s3333-stage3",
+      "resume": null,
+      "seed": 4444
+    },
+    "source": "/root/mhc2_plm/configs/study-esmc-300m-replica-s3333-stage3.toml"
+  },
+  "environment": {
+    "cuda": "13.0",
+    "device": "cuda:0",
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_memory_bytes": 101976440832,
+    "numpy": "2.2.6",
+    "platform": "Linux-6.8.0-100-generic-x86_64-with-glibc2.39",
+    "python": "3.10.21",
+    "scikit_learn": "1.7.2",
+    "scipy": "1.15.3",
+    "torch": "2.13.0+cu130",
+    "transformers": "4.57.6",
+    "world_size": 1
+  },
+  "initialization": {
+    "checkpoint": "/root/mhc2_plm/runs/study-esmc-300m-replica-s3333-stage2/best.pt",
+    "source_best_metric": 0.875280374430975,
+    "source_epoch": 10,
+    "source_global_step": 22000
+  },
+  "parameters": {
+    "frozen": 332011200,
+    "total": 335555906,
+    "trainable": 3544706
+  },
+  "started_unix": 1787886807.5720186
+}

@@ -1,0 +1,16 @@
+{
+  "ba": {
+    "auroc_500nm": 0.8760849237442017,
+    "average_precision_500nm": 0.8624588335175398,
+    "examples": 8192,
+    "mse": 0.03121165781406199,
+    "pearson_r": 0.7428695824244804,
+    "spearman_r": 0.7448200796171002
+  },
+  "el": {
+    "auroc": 0.9556474983692169,
+    "average_precision": 0.9578952439677435,
+    "examples": 8192,
+    "positive_fraction": 0.5
+  }
+}

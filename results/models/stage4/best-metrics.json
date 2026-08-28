@@ -1,0 +1,45 @@
+{
+  "best_metric": 0.8907979393846555,
+  "composite_metric": 0.8907979393846555,
+  "cuda_peak_memory_allocated_bytes": 44937381376,
+  "cuda_peak_memory_reserved_bytes": 49503272960,
+  "epoch": 5,
+  "evaluation": {
+    "ba": {
+      "auroc_500nm": 0.8828393220901489,
+      "average_precision_500nm": 0.8746024670483405,
+      "examples": 8192,
+      "mse": 0.03038568996063066,
+      "pearson_r": 0.7553213858676766,
+      "spearman_r": 0.756186196087293
+    },
+    "el": {
+      "auroc": 0.961155116558075,
+      "average_precision": 0.9638759330227213,
+      "examples": 8192,
+      "positive_fraction": 0.5
+    }
+  },
+  "evaluation_seconds": 13.311218292001286,
+  "examples_seen": 256000,
+  "global_step": 12000,
+  "improved": true,
+  "learning_rates": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "seconds": 519.628698225999,
+  "training": {
+    "ba_batches": 1009.0,
+    "ba_loss": 72.13484296947718,
+    "ba_primary": 72.02155677229166,
+    "el_batches": 991.0,
+    "el_loss": 400.55831591784954,
+    "el_primary": 400.4253743737936,
+    "gradient_norm_sum": 5534.750100761652,
+    "optimizer_steps": 2000.0
+  },
+  "training_examples_per_second": 505.6116938894143,
+  "training_seconds": 506.3174034420008
+}

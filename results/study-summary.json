@@ -1,0 +1,653 @@
+{
+  "runs": [
+    {
+      "best_composite": 0.517420092962494,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 0.8447824269997,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 573632640,
+        "total": 577632386,
+        "trainable": 3999746
+      },
+      "run": "benchmark-esmc-600m",
+      "training_seconds": 6.797142940999947
+    },
+    {
+      "best_composite": 0.402556799036323,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 1.0436600299999554,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 573632640,
+        "total": 577632386,
+        "trainable": 3999746
+      },
+      "run": "benchmark-esmc-600m-b128",
+      "training_seconds": 9.221878124000796
+    },
+    {
+      "best_composite": 0.5967131372800375,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 0.8899155290000635,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6348315906,
+        "trainable": 3035906
+      },
+      "run": "benchmark-esmc-6b-frozen",
+      "training_seconds": 4.25484218299971
+    },
+    {
+      "best_composite": 0.5021390956807491,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 2.122491570999955,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6348315906,
+        "trainable": 3035906
+      },
+      "run": "benchmark-esmc-6b-frozen-b128",
+      "training_seconds": 10.837686374999976
+    },
+    {
+      "best_composite": 0.47500156918154385,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 4.015983844999937,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6348315906,
+        "trainable": 3035906
+      },
+      "run": "benchmark-esmc-6b-frozen-b512",
+      "training_seconds": 44.95735931299987
+    },
+    {
+      "best_composite": 0.25431914801054967,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 0.751554051000312,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6354869506,
+        "trainable": 9589506
+      },
+      "run": "benchmark-esmc-6b-lora",
+      "training_seconds": 5.588462273999539
+    },
+    {
+      "best_composite": 0.36313846772142044,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 2.1744786030003525,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6354869506,
+        "trainable": 9589506
+      },
+      "run": "benchmark-esmc-6b-lora-b128",
+      "training_seconds": 21.110134436999942
+    },
+    {
+      "best_composite": 0.26166685073531837,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 1.0296100380001008,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6354869506,
+        "trainable": 9589506
+      },
+      "run": "benchmark-esmc-6b-lora-b16",
+      "training_seconds": 8.744764998999926
+    },
+    {
+      "best_composite": 0.35016481305351127,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 2.1864856570000484,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6354869506,
+        "trainable": 9589506
+      },
+      "run": "benchmark-esmc-6b-lora-b192",
+      "training_seconds": 29.918161795000742
+    },
+    {
+      "best_composite": 0.30983560968003343,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 2.1853762739992817,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6354869506,
+        "trainable": 9589506
+      },
+      "run": "benchmark-esmc-6b-lora-b256",
+      "training_seconds": 27.59286597800019
+    },
+    {
+      "best_composite": 0.34217838820656055,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 1.321572780999304,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 6345280000,
+        "total": 6354869506,
+        "trainable": 9589506
+      },
+      "run": "benchmark-esmc-6b-lora-b64",
+      "training_seconds": 12.995499273999485
+    },
+    {
+      "best_composite": 0.541551044415825,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 0.0,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "gpu-esmc-300m-benchmark",
+      "training_seconds": 0.0
+    },
+    {
+      "best_composite": 0.48666170418390287,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 0.0,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "gpu-esmc-300m-benchmark128",
+      "training_seconds": 0.0
+    },
+    {
+      "best_composite": 0.48484282704814485,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 0.0,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "gpu-esmc-300m-benchmark128-chunk128",
+      "training_seconds": 0.0
+    },
+    {
+      "best_composite": 0.48082354028795005,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 0.0,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "gpu-esmc-300m-benchmark128-chunk256",
+      "training_seconds": 0.0
+    },
+    {
+      "best_composite": 0.5316180946062135,
+      "best_epoch": 1,
+      "epochs_completed": 1,
+      "evaluation_seconds": 0.0,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "gpu-esmc-300m-benchmark64",
+      "training_seconds": 0.0
+    },
+    {
+      "best_composite": 0.832099521215941,
+      "best_epoch": 4,
+      "epochs_completed": 4,
+      "evaluation_seconds": 0.0,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": {
+          "ba_ap": 0.8282516953552801,
+          "ba_auroc": 0.8399204015731812,
+          "ba_examples": 8192,
+          "ba_mse": 0.037625387876824234,
+          "ba_pearson": 0.6760083545368969,
+          "ba_spearman": 0.6758936492678248,
+          "el_ap": 0.9067354155704732,
+          "el_auroc": 0.9057339131832123,
+          "el_examples": 8192
+        },
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "gpu-esmc-300m-rental",
+      "training_seconds": 0.0
+    },
+    {
+      "best_composite": null,
+      "best_epoch": null,
+      "epochs_completed": 0,
+      "evaluation_seconds": 0,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "gpu-esmc-300m-rental-preflight-attempts",
+      "training_seconds": 0
+    },
+    {
+      "best_composite": 0.5432804977063055,
+      "best_epoch": 3,
+      "epochs_completed": 3,
+      "evaluation_seconds": 0.0,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": null,
+        "full_fold": {
+          "ba_ap": 0.6392094814237724,
+          "ba_auroc": 0.6523333191871643,
+          "ba_examples": 8192,
+          "ba_mse": 0.061709547712202384,
+          "ba_pearson": 0.33003327795171233,
+          "ba_spearman": 0.315881919810337,
+          "el_ap": 0.628944229500719,
+          "el_auroc": 0.6393218338489532,
+          "el_examples": 8192
+        }
+      },
+      "parameters": {
+        "frozen": 0,
+        "total": 288578,
+        "trainable": 288578
+      },
+      "run": "pilot-small",
+      "training_seconds": 0.0
+    },
+    {
+      "best_composite": 0.8241664155180282,
+      "best_epoch": 4,
+      "epochs_completed": 4,
+      "evaluation_seconds": 53.5253689910096,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": {
+          "ba_ap": 0.8166914843613624,
+          "ba_auroc": 0.8310886919498444,
+          "ba_examples": 8192,
+          "ba_mse": 0.0393078227456745,
+          "ba_pearson": 0.6564775001892779,
+          "ba_spearman": 0.6581880458553508,
+          "el_ap": 0.9052674515575938,
+          "el_auroc": 0.9038320183753967,
+          "el_examples": 8192
+        },
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "study-esmc-300m-replica-s3333-stage1",
+      "training_seconds": 2032.2175828670079
+    },
+    {
+      "best_composite": 0.875280374430975,
+      "best_epoch": 11,
+      "epochs_completed": 12,
+      "evaluation_seconds": 159.2045920949895,
+      "evaluations": {
+        "core_disjoint": null,
+        "fixed": {
+          "ba_ap": 0.8549749538263343,
+          "ba_auroc": 0.8694888055324554,
+          "ba_examples": 8192,
+          "ba_mse": 0.032890561548734217,
+          "ba_pearson": 0.724783347730058,
+          "ba_spearman": 0.7275671510818005,
+          "el_ap": 0.9546055097274233,
+          "el_auroc": 0.952243834733963,
+          "el_examples": 8192
+        },
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "study-esmc-300m-replica-s3333-stage2",
+      "training_seconds": 7253.1728179389975
+    },
+    {
+      "best_composite": 0.8831243121264106,
+      "best_epoch": 8,
+      "epochs_completed": 8,
+      "evaluation_seconds": 106.62233332799951,
+      "evaluations": {
+        "core_disjoint": {
+          "ba_ap": 0.8296973858807875,
+          "ba_auroc": 0.8702224765575788,
+          "ba_examples": 12911,
+          "ba_mse": 0.03023506125549361,
+          "ba_pearson": 0.7331111178426015,
+          "ba_spearman": 0.7353921005308574,
+          "el_ap": 0.8487744169028286,
+          "el_auroc": 0.9554194833570437,
+          "el_examples": 572664
+        },
+        "fixed": {
+          "ba_ap": 0.8624588335175398,
+          "ba_auroc": 0.8760849237442017,
+          "ba_examples": 8192,
+          "ba_mse": 0.03121165781406199,
+          "ba_pearson": 0.7428695824244804,
+          "ba_spearman": 0.7448200796171002,
+          "el_ap": 0.9578952439677435,
+          "el_auroc": 0.9556474983692169,
+          "el_examples": 8192
+        },
+        "full_fold": {
+          "ba_ap": 0.8387885567392196,
+          "ba_auroc": 0.8782189336026982,
+          "ba_examples": 21794,
+          "ba_mse": 0.03068209015936841,
+          "ba_pearson": 0.747710339639408,
+          "ba_spearman": 0.7477989761267962,
+          "el_ap": 0.7754778726798323,
+          "el_auroc": 0.9561615877824907,
+          "el_examples": 1516156
+        }
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "study-esmc-300m-replica-s3333-stage3",
+      "training_seconds": 4034.055546177995
+    },
+    {
+      "best_composite": 0.8845188420130898,
+      "best_epoch": 12,
+      "epochs_completed": 12,
+      "evaluation_seconds": 159.36526004299958,
+      "evaluations": {
+        "core_disjoint": {
+          "ba_ap": 0.8319089746077115,
+          "ba_auroc": 0.8697692599665001,
+          "ba_examples": 12911,
+          "ba_mse": 0.030311729607962183,
+          "ba_pearson": 0.7301463698382873,
+          "ba_spearman": 0.7319022501985735,
+          "el_ap": 0.8608497582175296,
+          "el_auroc": 0.9588031625134766,
+          "el_examples": 572664
+        },
+        "fixed": {
+          "ba_ap": 0.8654741751726265,
+          "ba_auroc": 0.8759356737136841,
+          "ba_examples": 8192,
+          "ba_mse": 0.03107918800383109,
+          "ba_pearson": 0.7431445375160111,
+          "ba_spearman": 0.7444901335525317,
+          "el_ap": 0.9605861752610032,
+          "el_auroc": 0.9584089815616608,
+          "el_examples": 8192
+        },
+        "full_fold": null
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "study-esmc-300m-stage2",
+      "training_seconds": 7224.441256634
+    },
+    {
+      "best_composite": 0.8896054055013338,
+      "best_epoch": 8,
+      "epochs_completed": 8,
+      "evaluation_seconds": 106.97261205799805,
+      "evaluations": {
+        "core_disjoint": {
+          "ba_ap": 0.8359626782477496,
+          "ba_auroc": 0.8720378630130773,
+          "ba_examples": 12911,
+          "ba_mse": 0.030231047876808047,
+          "ba_pearson": 0.7371488217406104,
+          "ba_spearman": 0.7384815283802543,
+          "el_ap": 0.8667081406378943,
+          "el_auroc": 0.960892011073171,
+          "el_examples": 572664
+        },
+        "fixed": {
+          "ba_ap": 0.8726758832356963,
+          "ba_auroc": 0.8821039497852325,
+          "ba_examples": 8192,
+          "ba_mse": 0.03042112222019721,
+          "ba_pearson": 0.7540836619651694,
+          "ba_spearman": 0.7551180972876173,
+          "el_ap": 0.9623480852003831,
+          "el_auroc": 0.9598859250545502,
+          "el_examples": 8192
+        },
+        "full_fold": {
+          "ba_ap": 0.8480347772550899,
+          "ba_auroc": 0.8826348279250706,
+          "ba_examples": 21794,
+          "ba_mse": 0.030120540089926536,
+          "ba_pearson": 0.7564030570131414,
+          "ba_spearman": 0.7555448142303507,
+          "el_ap": 0.8019493827038222,
+          "el_auroc": 0.9620089351470988,
+          "el_examples": 1516156
+        }
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "study-esmc-300m-stage3",
+      "training_seconds": 4072.527364477004
+    },
+    {
+      "best_composite": 0.8907979393846555,
+      "best_epoch": 6,
+      "epochs_completed": 6,
+      "evaluation_seconds": 80.17504231900602,
+      "evaluations": {
+        "core_disjoint": {
+          "ba_ap": 0.8385609380365391,
+          "ba_auroc": 0.8729529590086813,
+          "ba_examples": 12911,
+          "ba_mse": 0.03016117506342327,
+          "ba_pearson": 0.7385276264768325,
+          "ba_spearman": 0.7395390610626159,
+          "el_ap": 0.8699626404386309,
+          "el_auroc": 0.9617134839927207,
+          "el_examples": 572664
+        },
+        "fixed": {
+          "ba_ap": 0.8746024670483405,
+          "ba_auroc": 0.8828393220901489,
+          "ba_examples": 8192,
+          "ba_mse": 0.03038568996063066,
+          "ba_pearson": 0.7553213858676766,
+          "ba_spearman": 0.756186196087293,
+          "el_ap": 0.9638759330227213,
+          "el_auroc": 0.961155116558075,
+          "el_examples": 8192
+        },
+        "full_fold": {
+          "ba_ap": 0.8502483120448319,
+          "ba_auroc": 0.883235291963426,
+          "ba_examples": 21794,
+          "ba_mse": 0.030087035641793675,
+          "ba_pearson": 0.7575750429928094,
+          "ba_spearman": 0.7563585182074009,
+          "el_ap": 0.8065677471387765,
+          "el_auroc": 0.9629720102825471,
+          "el_examples": 1516156
+        }
+      },
+      "parameters": {
+        "frozen": 332011200,
+        "total": 335555906,
+        "trainable": 3544706
+      },
+      "run": "study-esmc-300m-stage4",
+      "training_seconds": 3067.2978820580065
+    },
+    {
+      "best_composite": 0.8667878436485698,
+      "best_epoch": 11,
+      "epochs_completed": 12,
+      "evaluation_seconds": 217.10402837100628,
+      "evaluations": {
+        "core_disjoint": {
+          "ba_ap": 0.8051485871127363,
+          "ba_auroc": 0.8509083523285206,
+          "ba_examples": 12911,
+          "ba_mse": 0.03357047320603724,
+          "ba_pearson": 0.6905467089813144,
+          "ba_spearman": 0.6922375605888728,
+          "el_ap": 0.8165491129667937,
+          "el_auroc": 0.9475316228312607,
+          "el_examples": 572664
+        },
+        "fixed": {
+          "ba_ap": 0.8525337372176933,
+          "ba_auroc": 0.8640350997447968,
+          "ba_examples": 8192,
+          "ba_mse": 0.033939730810713595,
+          "ba_pearson": 0.7116116855314014,
+          "ba_spearman": 0.7136825235912645,
+          "el_ap": 0.9467861092079125,
+          "el_auroc": 0.9447184801101685,
+          "el_examples": 8192
+        },
+        "full_fold": {
+          "ba_ap": 0.8193500795719928,
+          "ba_auroc": 0.8618280930168649,
+          "ba_examples": 21794,
+          "ba_mse": 0.033577831359036726,
+          "ba_pearson": 0.7133106929489459,
+          "ba_spearman": 0.7144230757950396,
+          "el_ap": 0.7312281784634979,
+          "el_auroc": 0.9477581372961815,
+          "el_examples": 1516156
+        }
+      },
+      "parameters": {
+        "frozen": 573632640,
+        "total": 577632386,
+        "trainable": 3999746
+      },
+      "run": "study-esmc-600m",
+      "training_seconds": 10017.094235277
+    }
+  ],
+  "runs_root": "/Users/pavel/Library/CloudStorage/SynologyDrive-large/Tools/MHC-ensemble/experiments/mhc2_plm/runs"
+}

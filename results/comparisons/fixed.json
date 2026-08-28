@@ -1,0 +1,749 @@
+{
+  "best_ensemble": [
+    "stage3",
+    "600m",
+    "stage4",
+    "replica_s3333"
+  ],
+  "best_individual": "stage4",
+  "comparisons": {
+    "600m": {
+      "composite_metric": 0.8667878436485698,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8640350997447968,
+          "average_precision_500nm": 0.8525337372176933,
+          "examples": 8192,
+          "mse": 0.033939730810713595,
+          "pearson_r": 0.7116116855314014,
+          "spearman_r": 0.7136825235912645
+        },
+        "el": {
+          "auroc": 0.9447184801101685,
+          "average_precision": 0.9467861092079125,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "600m"
+      ]
+    },
+    "600m+replica_s3333": {
+      "composite_metric": 0.8864644932275692,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8811824917793274,
+          "average_precision_500nm": 0.8675907817772073,
+          "examples": 8192,
+          "mse": 0.029968503214531584,
+          "pearson_r": 0.7472412012790073,
+          "spearman_r": 0.7501654859824304
+        },
+        "el": {
+          "auroc": 0.9578364789485931,
+          "average_precision": 0.9595978009033483,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "600m",
+        "replica_s3333"
+      ]
+    },
+    "600m+stage4": {
+      "composite_metric": 0.8912576248825689,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8860662579536438,
+          "average_precision_500nm": 0.8754994679622321,
+          "examples": 8192,
+          "mse": 0.029064794860135502,
+          "pearson_r": 0.7565129671963975,
+          "spearman_r": 0.758787142906009
+        },
+        "el": {
+          "auroc": 0.9603913724422455,
+          "average_precision": 0.9620599019379887,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "600m",
+        "stage4"
+      ]
+    },
+    "600m+stage4+replica_s3333": {
+      "composite_metric": 0.8936617822668362,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8876700401306152,
+          "average_precision_500nm": 0.8759626065722826,
+          "examples": 8192,
+          "mse": 0.028568489290155333,
+          "pearson_r": 0.7610031380379321,
+          "spearman_r": 0.7634631964626832
+        },
+        "el": {
+          "auroc": 0.9620753824710846,
+          "average_precision": 0.9638985684277133,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "600m",
+        "stage4",
+        "replica_s3333"
+      ]
+    },
+    "replica_s3333": {
+      "composite_metric": 0.8831243121264106,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8760849237442017,
+          "average_precision_500nm": 0.8624588335175398,
+          "examples": 8192,
+          "mse": 0.03121165781406199,
+          "pearson_r": 0.7428695824244804,
+          "spearman_r": 0.7448200796171002
+        },
+        "el": {
+          "auroc": 0.9556474983692169,
+          "average_precision": 0.9578952439677435,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "replica_s3333"
+      ]
+    },
+    "stage2": {
+      "composite_metric": 0.8845188420130898,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8759356737136841,
+          "average_precision_500nm": 0.8654741751726265,
+          "examples": 8192,
+          "mse": 0.03107918800383109,
+          "pearson_r": 0.7431445375160111,
+          "spearman_r": 0.7444901335525317
+        },
+        "el": {
+          "auroc": 0.9584089815616608,
+          "average_precision": 0.9605861752610032,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2"
+      ]
+    },
+    "stage2+600m": {
+      "composite_metric": 0.8860013394340828,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.879756510257721,
+          "average_precision_500nm": 0.8682682952319889,
+          "examples": 8192,
+          "mse": 0.030169488994523656,
+          "pearson_r": 0.7454139603849796,
+          "spearman_r": 0.7476346082182718
+        },
+        "el": {
+          "auroc": 0.9586862027645111,
+          "average_precision": 0.9601486843291195,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "600m"
+      ]
+    },
+    "stage2+600m+replica_s3333": {
+      "composite_metric": 0.8903887590615887,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8838250637054443,
+          "average_precision_500nm": 0.8714150655290596,
+          "examples": 8192,
+          "mse": 0.029243166001779584,
+          "pearson_r": 0.7541757999799018,
+          "spearman_r": 0.7566892438614068
+        },
+        "el": {
+          "auroc": 0.9609517157077789,
+          "average_precision": 0.9626024568532296,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "600m",
+        "replica_s3333"
+      ]
+    },
+    "stage2+600m+stage4": {
+      "composite_metric": 0.8916786985876606,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8852316737174988,
+          "average_precision_500nm": 0.8747929887370685,
+          "examples": 8192,
+          "mse": 0.029060988913607706,
+          "pearson_r": 0.7570214176032748,
+          "spearman_r": 0.7589186363422239
+        },
+        "el": {
+          "auroc": 0.9614441096782684,
+          "average_precision": 0.9630175933516006,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "600m",
+        "stage4"
+      ]
+    },
+    "stage2+600m+stage4+replica_s3333": {
+      "composite_metric": 0.8934047990549057,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8866821527481079,
+          "average_precision_500nm": 0.8754859948689222,
+          "examples": 8192,
+          "mse": 0.028686398773989638,
+          "pearson_r": 0.7602848444096724,
+          "spearman_r": 0.7624711975003275
+        },
+        "el": {
+          "auroc": 0.962447315454483,
+          "average_precision": 0.9642048836073593,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "600m",
+        "stage4",
+        "replica_s3333"
+      ]
+    },
+    "stage2+replica_s3333": {
+      "composite_metric": 0.8894501342383363,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8816359639167786,
+          "average_precision_500nm": 0.8699429101766742,
+          "examples": 8192,
+          "mse": 0.029716775452100486,
+          "pearson_r": 0.7533929566468922,
+          "spearman_r": 0.7553166393012058
+        },
+        "el": {
+          "auroc": 0.960361510515213,
+          "average_precision": 0.9624101058744614,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "replica_s3333"
+      ]
+    },
+    "stage2+stage3": {
+      "composite_metric": 0.8887880023380135,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8808987736701965,
+          "average_precision_500nm": 0.8709254106430108,
+          "examples": 8192,
+          "mse": 0.030241506093108966,
+          "pearson_r": 0.7520743524146827,
+          "spearman_r": 0.7533282438026653
+        },
+        "el": {
+          "auroc": 0.9599312841892242,
+          "average_precision": 0.9622475990779504,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage3"
+      ]
+    },
+    "stage2+stage3+600m": {
+      "composite_metric": 0.8906981235185172,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.884276807308197,
+          "average_precision_500nm": 0.873243588138741,
+          "examples": 8192,
+          "mse": 0.029257613546467914,
+          "pearson_r": 0.7553108591164958,
+          "spearman_r": 0.7572911409817503
+        },
+        "el": {
+          "auroc": 0.9608557522296906,
+          "average_precision": 0.9623490754196854,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage3",
+        "600m"
+      ]
+    },
+    "stage2+stage3+600m+replica_s3333": {
+      "composite_metric": 0.8926526671322339,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8859869241714478,
+          "average_precision_500nm": 0.8743558108921834,
+          "examples": 8192,
+          "mse": 0.028836255700605586,
+          "pearson_r": 0.7589861237869637,
+          "spearman_r": 0.7612638324901634
+        },
+        "el": {
+          "auroc": 0.9619754552841187,
+          "average_precision": 0.9636621652864051,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage3",
+        "600m",
+        "replica_s3333"
+      ]
+    },
+    "stage2+stage3+600m+stage4": {
+      "composite_metric": 0.8924351515231952,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8857501745223999,
+          "average_precision_500nm": 0.8754875196207266,
+          "examples": 8192,
+          "mse": 0.029025580393992795,
+          "pearson_r": 0.7587199305726037,
+          "spearman_r": 0.7604560351927897
+        },
+        "el": {
+          "auroc": 0.9618346393108368,
+          "average_precision": 0.9634358616869404,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage3",
+        "600m",
+        "stage4"
+      ]
+    },
+    "stage2+stage3+600m+stage4+replica_s3333": {
+      "composite_metric": 0.8937890148343011,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8869127631187439,
+          "average_precision_500nm": 0.8760877481041995,
+          "examples": 8192,
+          "mse": 0.02869575190875225,
+          "pearson_r": 0.7612287074542305,
+          "spearman_r": 0.763200776350568
+        },
+        "el": {
+          "auroc": 0.9626263678073883,
+          "average_precision": 0.964388220956842,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage3",
+        "600m",
+        "stage4",
+        "replica_s3333"
+      ]
+    },
+    "stage2+stage3+replica_s3333": {
+      "composite_metric": 0.8915739559373933,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8839411735534668,
+          "average_precision_500nm": 0.873046131947143,
+          "examples": 8192,
+          "mse": 0.029367218825618144,
+          "pearson_r": 0.7575987866267894,
+          "spearman_r": 0.7593007294907042
+        },
+        "el": {
+          "auroc": 0.9613092243671417,
+          "average_precision": 0.9634466392021753,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage3",
+        "replica_s3333"
+      ]
+    },
+    "stage2+stage3+stage4": {
+      "composite_metric": 0.890404264560662,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8825452327728271,
+          "average_precision_500nm": 0.8732498774218527,
+          "examples": 8192,
+          "mse": 0.03001367000987907,
+          "pearson_r": 0.7549854479922326,
+          "spearman_r": 0.7560852733037472
+        },
+        "el": {
+          "auroc": 0.9608260691165924,
+          "average_precision": 0.9632603083609959,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage3",
+        "stage4"
+      ]
+    },
+    "stage2+stage3+stage4+replica_s3333": {
+      "composite_metric": 0.8926018964860523,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8848772048950195,
+          "average_precision_500nm": 0.8747203673986181,
+          "examples": 8192,
+          "mse": 0.02927405732940514,
+          "pearson_r": 0.7593221145937754,
+          "spearman_r": 0.7608073319375808
+        },
+        "el": {
+          "auroc": 0.9619830548763275,
+          "average_precision": 0.9642252115790866,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage3",
+        "stage4",
+        "replica_s3333"
+      ]
+    },
+    "stage2+stage4": {
+      "composite_metric": 0.8900743169458332,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8820698261260986,
+          "average_precision_500nm": 0.8728316433116262,
+          "examples": 8192,
+          "mse": 0.030004093394752008,
+          "pearson_r": 0.7541642373261641,
+          "spearman_r": 0.7552783568492081
+        },
+        "el": {
+          "auroc": 0.9608094394207001,
+          "average_precision": 0.9632537649103696,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage4"
+      ]
+    },
+    "stage2+stage4+replica_s3333": {
+      "composite_metric": 0.8925302479889872,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8847487568855286,
+          "average_precision_500nm": 0.874343674988255,
+          "examples": 8192,
+          "mse": 0.02919191438966913,
+          "pearson_r": 0.7591172573021149,
+          "spearman_r": 0.7607307953000398
+        },
+        "el": {
+          "auroc": 0.9619932472705841,
+          "average_precision": 0.9642617304977208,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage2",
+        "stage4",
+        "replica_s3333"
+      ]
+    },
+    "stage3": {
+      "composite_metric": 0.8896054055013338,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8821039497852325,
+          "average_precision_500nm": 0.8726758832356963,
+          "examples": 8192,
+          "mse": 0.03042112222019721,
+          "pearson_r": 0.7540836619651694,
+          "spearman_r": 0.7551180972876173
+        },
+        "el": {
+          "auroc": 0.9598859250545502,
+          "average_precision": 0.9623480852003831,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage3"
+      ]
+    },
+    "stage3+600m": {
+      "composite_metric": 0.8900529389433336,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8849480748176575,
+          "average_precision_500nm": 0.8735954309143082,
+          "examples": 8192,
+          "mse": 0.029278645650605666,
+          "pearson_r": 0.7545557862504328,
+          "spearman_r": 0.7568673044257809
+        },
+        "el": {
+          "auroc": 0.9595960378646851,
+          "average_precision": 0.9611118568405593,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage3",
+        "600m"
+      ]
+    },
+    "stage3+600m+replica_s3333": {
+      "composite_metric": 0.8927727264080509,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8868582248687744,
+          "average_precision_500nm": 0.8746296013629531,
+          "examples": 8192,
+          "mse": 0.028733321767043553,
+          "pearson_r": 0.7595363365229193,
+          "spearman_r": 0.7621038962394818
+        },
+        "el": {
+          "auroc": 0.9614892899990082,
+          "average_precision": 0.9632070542415017,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage3",
+        "600m",
+        "replica_s3333"
+      ]
+    },
+    "stage3+600m+stage4": {
+      "composite_metric": 0.8930457879263044,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8870190978050232,
+          "average_precision_500nm": 0.8766910148967211,
+          "examples": 8192,
+          "mse": 0.028850427930394433,
+          "pearson_r": 0.760205573739967,
+          "spearman_r": 0.7620320818803967
+        },
+        "el": {
+          "auroc": 0.9616786539554596,
+          "average_precision": 0.9632798262047677,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage3",
+        "600m",
+        "stage4"
+      ]
+    },
+    "stage3+600m+stage4+replica_s3333": {
+      "composite_metric": 0.8944924250400443,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8880835175514221,
+          "average_precision_500nm": 0.8769769818489155,
+          "examples": 8192,
+          "mse": 0.028503881674872653,
+          "pearson_r": 0.7628011327633302,
+          "spearman_r": 0.7649309806752096
+        },
+        "el": {
+          "auroc": 0.9626545011997223,
+          "average_precision": 0.9644305486457029,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage3",
+        "600m",
+        "stage4",
+        "replica_s3333"
+      ]
+    },
+    "stage3+replica_s3333": {
+      "composite_metric": 0.8920918717752588,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8848283886909485,
+          "average_precision_500nm": 0.8735388500084637,
+          "examples": 8192,
+          "mse": 0.029295952821953943,
+          "pearson_r": 0.7591297366973718,
+          "spearman_r": 0.7608715573241103
+        },
+        "el": {
+          "auroc": 0.9611237049102783,
+          "average_precision": 0.9632856568024366,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage3",
+        "replica_s3333"
+      ]
+    },
+    "stage3+stage4": {
+      "composite_metric": 0.8907761025742,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.882954478263855,
+          "average_precision_500nm": 0.8741395209934647,
+          "examples": 8192,
+          "mse": 0.03025665808053167,
+          "pearson_r": 0.7556811715025236,
+          "spearman_r": 0.7565529038186131
+        },
+        "el": {
+          "auroc": 0.9609533548355103,
+          "average_precision": 0.9635154056949118,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage3",
+        "stage4"
+      ]
+    },
+    "stage3+stage4+replica_s3333": {
+      "composite_metric": 0.8933847052865299,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.885837197303772,
+          "average_precision_500nm": 0.8756706125860754,
+          "examples": 8192,
+          "mse": 0.02919025150146539,
+          "pearson_r": 0.7609974771821819,
+          "spearman_r": 0.7624404202625237
+        },
+        "el": {
+          "auroc": 0.962223619222641,
+          "average_precision": 0.9644805274375248,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage3",
+        "stage4",
+        "replica_s3333"
+      ]
+    },
+    "stage4": {
+      "composite_metric": 0.8907979393846555,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8828393220901489,
+          "average_precision_500nm": 0.8746024670483405,
+          "examples": 8192,
+          "mse": 0.03038568996063066,
+          "pearson_r": 0.7553213858676766,
+          "spearman_r": 0.756186196087293
+        },
+        "el": {
+          "auroc": 0.961155116558075,
+          "average_precision": 0.9638759330227213,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage4"
+      ]
+    },
+    "stage4+replica_s3333": {
+      "composite_metric": 0.8932326975805308,
+      "evaluation": {
+        "ba": {
+          "auroc_500nm": 0.8857421875,
+          "average_precision_500nm": 0.8750599545627161,
+          "examples": 8192,
+          "mse": 0.029130072474533975,
+          "pearson_r": 0.7607077011874377,
+          "spearman_r": 0.7623483317551808
+        },
+        "el": {
+          "auroc": 0.9620674550533295,
+          "average_precision": 0.9644134465813559,
+          "examples": 8192,
+          "positive_fraction": 0.5
+        }
+      },
+      "members": [
+        "stage4",
+        "replica_s3333"
+      ]
+    }
+  },
+  "inputs": {
+    "600m": "/root/mhc2_plm/runs/study-esmc-600m/evaluation-fixed/predictions.tsv.gz",
+    "replica_s3333": "/root/mhc2_plm/runs/study-esmc-300m-replica-s3333-stage3/evaluation-fixed/predictions.tsv.gz",
+    "stage2": "/root/mhc2_plm/runs/study-esmc-300m-stage2/evaluation-fixed/predictions.tsv.gz",
+    "stage3": "/root/mhc2_plm/runs/study-esmc-300m-stage3/evaluation-fixed/predictions.tsv.gz",
+    "stage4": "/root/mhc2_plm/runs/study-esmc-300m-stage4/evaluation-fixed/predictions.tsv.gz"
+  }
+}

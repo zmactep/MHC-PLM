@@ -1,0 +1,58 @@
+[run]
+name = "study-esmc-300m-replica-s3333-stage3"
+seed = 4444
+output_dir = "runs/study-esmc-300m-replica-s3333-stage3"
+init_checkpoint = "runs/study-esmc-300m-replica-s3333-stage2/best.pt"
+
+[data]
+root = "data/prepared"
+eval_root = "data/prepared/validation-fold1"
+eval_exclude = "data/prepared/validation-fold1/eval.tsv.gz"
+fold = 1
+batch_size = 128
+eval_batch_size = 128
+num_workers = 4
+shuffle_buffer = 32768
+steps_per_epoch = 2000
+eval_max_batches = 64
+ba_fraction = 0.50
+max_alleles = 14
+max_peptide_length = 64
+max_context_length = 16
+max_mhc_length = 64
+
+[model]
+backbone = "hf"
+model_name = "biohub/ESMC-300M"
+model_revision = "a59b831785f907e96e6a246b1d142bfb76df31ee"
+cache_dir = "models/huggingface"
+backbone_dtype = "bf16"
+attention_implementation = "sdpa"
+interaction_dim = 256
+interaction_heads = 8
+interaction_layers = 2
+core_length = 9
+allow_reverse = true
+dropout = 0.1
+lora = true
+lora_rank = 16
+lora_alpha = 32
+lora_dropout = 0.05
+gradient_checkpointing = false
+backbone_chunk_size = 256
+pooling_temperature = 0.15
+
+[optimization]
+epochs = 8
+learning_rate_head = 0.000075
+learning_rate_backbone = 0.000005
+weight_decay = 0.01
+warmup_fraction = 0.02
+gradient_accumulation = 1
+precision = "bf16"
+max_grad_norm = 1.0
+ba_loss = "huber"
+el_pos_weight = 10.04
+core_entropy_weight = 0.00005
+early_stopping_patience = 3
+metric = "composite"

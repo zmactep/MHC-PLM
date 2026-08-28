@@ -1,0 +1,25 @@
+{
+  "core_disjoint": {
+    "ba_rows_after_semantic_selection_exclusion": 12911,
+    "el_rows_after_semantic_selection_exclusion": 572664,
+    "source": "data/prepared/core-disjoint-fold1/manifest.json"
+  },
+  "full_fold": {
+    "ba_rows_after_semantic_selection_exclusion": 21794,
+    "el_rows_after_semantic_selection_exclusion": 1516156,
+    "held_out_fold": 1
+  },
+  "model_selection": {
+    "comparison_scope": "core_disjoint",
+    "fixed_subset_rows": 16384,
+    "preselected_ensemble": [
+      "stage3",
+      "600m",
+      "stage4",
+      "replica_s3333"
+    ],
+    "selection_rows_are_excluded_by_parsed_example_equality": true,
+    "source": "runs/comparison-followup-core-disjoint/preselected-full-ensemble.txt"
+  },
+  "schema_version": 1
+}

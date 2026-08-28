@@ -1,0 +1,25 @@
+{
+  "exact_overlaps": {
+    "all_test_vs_all_train": 0
+  },
+  "held_out_fold": 1,
+  "shared_9mer_audit": {
+    "shared_test_9mer_fraction": 0.4014618417000511,
+    "shared_unique_9mers": 1216270,
+    "test_peptides_with_train_9mer": 856113,
+    "test_peptides_with_train_9mer_fraction": 0.6293167007869096,
+    "test_unique_9mers": 3029603,
+    "train_unique_9mers": 10087520
+  },
+  "status": "no_exact_peptide_leakage",
+  "train_folds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "unique_peptides": {
+    "all_test": 1360385,
+    "all_train": 5397572
+  }
+}

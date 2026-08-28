@@ -1,0 +1,53 @@
+[run]
+name = "benchmark-esmc-6b-frozen-b512"
+seed = 1111
+output_dir = "runs/benchmark-esmc-6b-frozen-b512"
+
+[data]
+root = "data/prepared"
+eval_root = "data/prepared/validation-fold1"
+fold = 1
+batch_size = 512
+eval_batch_size = 256
+num_workers = 4
+shuffle_buffer = 4096
+steps_per_epoch = 10
+eval_max_batches = 1
+ba_fraction = 0.30
+max_alleles = 14
+max_peptide_length = 64
+max_context_length = 16
+max_mhc_length = 64
+
+[model]
+backbone = "hf"
+model_name = "biohub/ESMC-6B"
+model_revision = "45b0fa5d7fb06faefbd5e3b89bdcef35d564e79a"
+cache_dir = "models/huggingface"
+backbone_dtype = "bf16"
+attention_implementation = "sdpa"
+interaction_dim = 256
+interaction_heads = 8
+interaction_layers = 2
+core_length = 9
+allow_reverse = true
+dropout = 0.1
+freeze_backbone = true
+gradient_checkpointing = false
+backbone_chunk_size = 512
+pooling_temperature = 0.15
+
+[optimization]
+epochs = 1
+learning_rate_head = 0.0003
+learning_rate_backbone = 0.000005
+weight_decay = 0.01
+warmup_fraction = 0.10
+gradient_accumulation = 1
+precision = "bf16"
+max_grad_norm = 1.0
+ba_loss = "huber"
+el_pos_weight = 10.04
+core_entropy_weight = 0.00005
+early_stopping_patience = 0
+metric = "composite"

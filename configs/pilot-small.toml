@@ -1,0 +1,48 @@
+[run]
+name = "pilot-small"
+seed = 1111
+output_dir = "runs/pilot-small"
+
+[data]
+root = "data/prepared/validation-fold1"
+fold = 1
+batch_size = 32
+eval_batch_size = 64
+num_workers = 0
+shuffle_buffer = 512
+steps_per_epoch = 24
+eval_max_batches = 8
+ba_fraction = 0.5
+max_alleles = 14
+max_peptide_length = 40
+max_context_length = 16
+max_mhc_length = 64
+
+[model]
+backbone = "small"
+d_model = 64
+encoder_layers = 1
+encoder_heads = 4
+interaction_dim = 64
+interaction_heads = 4
+interaction_layers = 1
+core_length = 9
+allow_reverse = true
+dropout = 0.1
+pooling_temperature = 0.2
+backbone_chunk_size = 32
+
+[optimization]
+epochs = 3
+learning_rate_head = 0.0005
+learning_rate_backbone = 0.0003
+weight_decay = 0.01
+warmup_fraction = 0.1
+gradient_accumulation = 1
+precision = "fp32"
+max_grad_norm = 1.0
+ba_loss = "huber"
+el_pos_weight = 1.0
+core_entropy_weight = 0.0001
+early_stopping_patience = 3
+metric = "composite"

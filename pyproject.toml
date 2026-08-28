@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mhc-plm"
+version = "0.1.0"
+description = "Core-aware ESM-C ensemble for joint MHC-II BA and EL prediction."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+dependencies = [
+    "huggingface-hub>=0.34,<2",
+    "numpy>=1.26,<3",
+    "safetensors>=0.5,<1",
+    "scikit-learn>=1.4,<2",
+    "scipy>=1.12,<2",
+    "torch>=2.5,<3",
+    "tomli>=2; python_version < '3.11'",
+    "tqdm>=4.66,<5",
+    "transformers>=4.57.6,<5",
+]
+
+[project.optional-dependencies]
+gpu = [
+    "peft>=0.13,<1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8,<9",
+    "ruff>=0.12,<1",
+]
+
+[project.scripts]
+mhc2-plm-data = "mhc2_plm.data:main"
+mhc2-plm-core-disjoint = "mhc2_plm.core_disjoint:main"
+mhc2-plm-train = "mhc2_plm.train:main"
+mhc2-plm-evaluate = "mhc2_plm.evaluate:main"
+mhc2-plm-ensemble = "mhc2_plm.ensemble:main"
+mhc2-plm-summarize = "mhc2_plm.summarize:main"
+mhc2-plm-verify = "mhc2_plm.verify:main"
+mhc2-plm-predict = "mhc2_plm.predict:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+packages = ["mhc2_plm"]
+
+[tool.uv.sources]
+transformers = { path = "vendor/transformers-4.57.6-py3-none-any.whl" }
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

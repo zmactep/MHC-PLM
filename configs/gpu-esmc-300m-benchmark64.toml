@@ -1,0 +1,54 @@
+[run]
+name = "gpu-esmc-300m-benchmark64"
+seed = 1111
+output_dir = "runs/gpu-esmc-300m-benchmark64"
+
+[data]
+root = "data/prepared"
+eval_root = "data/prepared/validation-fold1"
+fold = 1
+batch_size = 64
+eval_batch_size = 64
+num_workers = 4
+shuffle_buffer = 4096
+steps_per_epoch = 20
+eval_max_batches = 2
+ba_fraction = 0.5
+max_alleles = 14
+max_peptide_length = 64
+max_context_length = 16
+max_mhc_length = 64
+
+[model]
+backbone = "hf"
+model_name = "biohub/ESMC-300M"
+model_revision = "a59b831785f907e96e6a246b1d142bfb76df31ee"
+cache_dir = "models/huggingface"
+interaction_dim = 256
+interaction_heads = 8
+interaction_layers = 2
+core_length = 9
+allow_reverse = true
+dropout = 0.1
+lora = true
+lora_rank = 16
+lora_alpha = 32
+lora_dropout = 0.05
+gradient_checkpointing = false
+backbone_chunk_size = 64
+pooling_temperature = 0.15
+
+[optimization]
+epochs = 1
+learning_rate_head = 0.0003
+learning_rate_backbone = 0.00002
+weight_decay = 0.01
+warmup_fraction = 0.1
+gradient_accumulation = 1
+precision = "bf16"
+max_grad_norm = 1.0
+ba_loss = "huber"
+el_pos_weight = 10.04
+core_entropy_weight = 0.00005
+early_stopping_patience = 0
+metric = "composite"

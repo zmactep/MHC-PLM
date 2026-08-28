@@ -1,0 +1,118 @@
+{
+  "bundle": "mhc2_plm",
+  "manifest_scope": "original 35 GB offline experiment bundle; hashes do not describe this lightweight source release",
+  "created_date": "2026-08-27",
+  "updated_date": "2026-08-28",
+  "data": {
+    "archive_sha256": "bde8e21addba99ed8a2202f5c6aff40d653cddc425aa728fb5b9378c3aaa2261",
+    "ba_rows": 129110,
+    "el_rows": 7594916,
+    "folds": 5,
+    "core_disjoint_manifest_sha256": "40096f9ef679b986fef4c81faea714292fa3df52d4b2274722d7ec019dd84a77",
+    "manifest_sha256": "c3c5cec7b483a70601923c7d461b92fd14950649c238932072d895e0820a8c86",
+    "prepared_rows": 7724026,
+    "shards": 640,
+    "validation_manifest_sha256": "0616add0aec4e0ea8aaa76a528d2d8f2c8906d3abf1ac07e10e738361c6f2d47"
+  },
+  "environment": {
+    "python": "3.10",
+    "pyproject_sha256": "3c544fa74202e010da3f2ba4116ec84c3dd13bd84e3ca1ace396f1ad9fd5ace6",
+    "transformers_wheel_sha256": "b77a6288a00b6166599af430c14c7b5d7c5aebe44a8f454ee121ef1730f5ff4c",
+    "uv_lock_sha256": "4b259cd8c53e801f6fa4838b0f0be4ef9cc96df67cc1f3b9adcf27d0a3c78a3e"
+  },
+  "models": {
+    "manifest_sha256": "b70a3bbfa6b1ef4d413eb50768a110f29757810a72358011fe20cc5218275c02",
+    "snapshots": [
+      {
+        "model": "biohub/ESMC-300M",
+        "parameters": 332011200,
+        "revision": "a59b831785f907e96e6a246b1d142bfb76df31ee"
+      },
+      {
+        "model": "biohub/ESMC-600M",
+        "parameters": 573632640,
+        "revision": "a7e82012c83126b9eedb055fea9fa84b6c02f094"
+      },
+      {
+        "model": "biohub/ESMC-6B",
+        "parameters": 6345280000,
+        "revision": "45b0fa5d7fb06faefbd5e3b89bdcef35d564e79a"
+      }
+    ]
+  },
+  "gpu_run": {
+    "backbone": "biohub/ESMC-300M",
+    "best_checkpoint_sha256": "f050b2d76459ccbed60de3876e6305d11d9aaa17e9d8bc13152150ba09435b6c",
+    "best_safetensors_sha256": "8d2b13251bba87efaec019fce35db9627088d41349ac274ead98b41feff414ca",
+    "fixed_validation": {
+      "ba_auroc_500nm": 0.8399204015731812,
+      "ba_examples": 8192,
+      "ba_pearson_r": 0.6760083545368969,
+      "el_auroc": 0.9057339131832123,
+      "el_examples": 8192,
+      "metrics_sha256": "bede54bd8363fa5bac7d9215a75d3544736eb70f7c3d94432b0181f703589cbc",
+      "predictions_sha256": "db298b490d1f0af9d51be8b52c708062824a3576fe339003a11284afcd3109e1"
+    },
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "optimizer_steps": 8000,
+    "sampled_examples": 1024000,
+    "status": "complete",
+    "wall_seconds": 2137.23
+  },
+  "pilot": {
+    "best_checkpoint_sha256": "22b244b36303a701268bddf6926f68296642f2d578a8b38e08356de0b2fc2753",
+    "best_safetensors_sha256": "55648c4d152409d9dc521988916742825b6a7cafc749eaa64d333fb57d94ef0c",
+    "full_validation": {
+      "ba_auroc_500nm": 0.6523333191871643,
+      "ba_examples": 8192,
+      "ba_pearson_r": 0.33003327795171233,
+      "el_auroc": 0.6393218338489532,
+      "el_examples": 8192,
+      "metrics_sha256": "ed7325e0007c1db666558a1b2d3190c33308360f3c04dd31164749ec990887a5",
+      "predictions_sha256": "c34f7372546418c795d54d1072a93a3ab37ad825981a67e1e72f882bb9a74af7"
+    },
+    "quick_validation_metrics_sha256": "1276d77bc253c61ac0f39b66fa0df31f45e55f50e2a0e171c0701553ab38d9e3",
+    "optimizer_steps": 72
+  },
+  "study": {
+    "status": "complete",
+    "selection_scope": "core-disjoint-fold1",
+    "preselected_ensemble": [
+      "stage3",
+      "600m",
+      "stage4",
+      "replica_s3333"
+    ],
+    "fixed_composite": 0.8944924250400443,
+    "core_disjoint": {
+      "composite": 0.866341447431238,
+      "ba_examples": 12911,
+      "ba_auroc_500nm": 0.8795781333432586,
+      "ba_average_precision_500nm": 0.8432509682864474,
+      "el_examples": 572664,
+      "el_auroc": 0.9633044656226264,
+      "el_average_precision": 0.8730517488631739
+    },
+    "full_fold": {
+      "composite": 0.8572583300612281,
+      "ba_examples": 21794,
+      "ba_auroc_500nm": 0.8881501373829886,
+      "ba_average_precision_500nm": 0.8529772425709462,
+      "ba_pearson_r": 0.7654025002504102,
+      "el_examples": 1516156,
+      "el_positive_fraction": 0.08164859025060746,
+      "el_auroc": 0.9644079925097755,
+      "el_average_precision": 0.8110726901017381
+    },
+    "runs_sha256_manifest_sha256": "08c1c0b979c6e308e0d432d3fce50a92e0150d2e16490fc4473fd27abbf0e759",
+    "full_comparison_sha256": "eb53a07636d2d41dc968fdd48262406c68b14022191a0220ca6742404dfd3f1f",
+    "full_ensemble_predictions_sha256": "8a8d803ce53aca128ebc6e31b32699240c1e8d0cc2c58ddbccdcfa7d06bf3d96"
+  },
+  "verification": {
+    "deep_rows_checked": 7724026,
+    "model_files_checked": 21,
+    "offline_esmc_300m_forward": true,
+    "status": "ok",
+    "unit_tests_passed": 18
+  }
+}
