@@ -6,6 +6,10 @@ peptide-to-MHC cross-attention, explicit forward and
 reverse 9-mer binding registers, multi-allelic multiple-instance pooling, and a context
 branch restricted to the EL task.
 
+## Architecture at a glance
+
+![MHC-PLM network architecture](docs/assets/mhc-plm-architecture.svg)
+
 The paired weights-only model release is
 **[zmactep/MHC-PLM](https://huggingface.co/zmactep/MHC-PLM)**. Hugging Face contains the
 Model Card, ensemble manifest, adapter/head weights, and weight license; all source code,
