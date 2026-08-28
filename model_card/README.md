@@ -64,7 +64,7 @@ eluted-ligand presentation (EL) prediction. The primary release is a four-member
 selected on a peptide-9-mer-disjoint subset and frozen before evaluation on the remaining
 full fold.
 
-![MHC-PLM network architecture](https://raw.githubusercontent.com/zmactep/MHC-PLM/main/docs/assets/mhc-plm-architecture.svg)
+![MHC-PLM network architecture](https://huggingface.co/zmactep/MHC-PLM/resolve/main/assets/mhc-plm-architecture.svg)
 
 The architecture combines pinned ESM-C encoders with peptide-to-MHC cross-attention,
 explicit forward/reverse 9-mer binding-register enumeration, multi-allelic
